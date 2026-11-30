@@ -400,13 +400,22 @@ export function renderGameBoard({
         done + 1
       }</button>`;
     } else {
-      inputRow.innerHTML = `<div class="text-input"><div class="input-label">$</div><input class="guess-input" type="text" inputmode="decimal" data-type="currency" pattern="^\\$\\d{1,3}(,\\d{3})*(\\.\\d+)?$" aria-label="Your guess" placeholder="Enter a guess..." /></div><div class="button-wrap"><button class="guess-button" type="button">SUBMIT</button></div>`;
-      const input = inputRow.querySelector(".guess-input");
-      if (input) {
-        input.addEventListener("focus", () => input.setAttribute("placeholder", "0.00"));
-        input.addEventListener("blur", () =>
-          input.setAttribute("placeholder", "Enter a guess...")
-        );
+      // Keep the live guess field mounted. Mobile keyboards open → viewport/`dvh`
+      // resize → render() used to rebuild this via innerHTML and instantly blur.
+      const existingGuess = inputRow.querySelector(".guess-input:not(:disabled)");
+      const alreadyGuessingUi =
+        existingGuess &&
+        inputRow.querySelector(".guess-button:not(:disabled)") &&
+        !inputRow.querySelector(".pill");
+      if (!alreadyGuessingUi) {
+        inputRow.innerHTML = `<div class="text-input"><div class="input-label">$</div><input class="guess-input" type="text" inputmode="decimal" data-type="currency" pattern="^\\$\\d{1,3}(,\\d{3})*(\\.\\d+)?$" aria-label="Your guess" placeholder="Enter a guess..." /></div><div class="button-wrap"><button class="guess-button" type="button">SUBMIT</button></div>`;
+        const input = inputRow.querySelector(".guess-input");
+        if (input) {
+          input.addEventListener("focus", () => input.setAttribute("placeholder", "0.00"));
+          input.addEventListener("blur", () =>
+            input.setAttribute("placeholder", "Enter a guess...")
+          );
+        }
       }
     }
   }
