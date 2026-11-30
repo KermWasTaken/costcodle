@@ -207,6 +207,10 @@ export function createCheckoutGame() {
           uiPhase !== "printing" &&
           !busy
         ) {
+          // Keyboard open resizes the play column; don't re-render while typing
+          // or the rebuilt input steals focus and closes the keyboard.
+          const active = document.activeElement;
+          if (active?.matches?.("#input-row .guess-input")) return;
           render();
         }
       }).observe(playCol);
