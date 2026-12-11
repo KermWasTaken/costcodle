@@ -1,4 +1,4 @@
-# Mediavine Ads.txt v20261016
+# Mediavine Ads.txt v20261209
 managerdomain=mediavine.com
 contact=sales@mediavine.com
 ownerdomain=costcodle.com
@@ -49,7 +49,7 @@ rhythmone.com, 949103067, DIRECT, a670c89d4a324e47
 video.unrulymedia.com, 949103067, DIRECT
 themediagrid.com, U1NDYR, DIRECT, 35d5010d7789b49d
 themediagrid.com, ICAFX4, DIRECT, 35d5010d7789b49d
-improvedigital.com, 1625, DIRECT
+improvedigital.com, 2968, RESELLER
 conversantmedia.com, 41025, DIRECT, 03113cd04947736d
 smartadserver.com, 3860, DIRECT, 060d053dcf45cbf3
 sharethrough.com, 47b99924, DIRECT, d53b998a7bd4ecd2
@@ -66,6 +66,7 @@ rubiconproject.com, 22412, RESELLER, 0bfd66d529a55807
 pubmatic.com, 160318, RESELLER, 5d62403b186f2ace
 video.unrulymedia.com, 3408527385, DIRECT
 trustx.org, 4113, DIRECT, 1d2c8a747a749d25
+rubiconproject.com, 29091, RESELLER, 0bfd66d529a55807
 # Blockthrough Seats
 blockthrough.com,5161256536244224, DIRECT
 trustedstack.com, TS3YM7Z35, RESELLER
@@ -88,8 +89,6 @@ e-planning.net,e4ff9f6416211a05,DIRECT,c1ba615865ed87b2
 connatix.com, 2114078464564569, DIRECT, 2af98acdee0e81ed
 connatix.com, 2122661585266952, RESELLER, 2af98acdee0e81ed
 video.unrulymedia.com, 687806135, RESELLER
-pubmatic.com, 156592, RESELLER, 5d62403b186f2ace
-rubiconproject.com, 19564, RESELLER, 0bfd66d529a55807
 amxrtb.com, 105199953, DIRECT
 pubmatic.com, 158355, RESELLER
 trustedstack.com, TSUKNZU26, DIRECT
@@ -107,11 +106,7 @@ rubiconproject.com, 26800, RESELLER, 0bfd66d529a55807
 onetag.com, 95c9026ad15398d, DIRECT
 onetag.com, 9688f9e05d60d08, DIRECT
 onetag.com, 96ab42f8beba46e, DIRECT
-appnexus.com, 13099, RESELLER
-pubmatic.com, 161593, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 11006, RESELLER, 0bfd66d529a55807
-video.unrulymedia.com, 586616193, RESELLER
-smartadserver.com, 4111, RESELLER
 minutemedia.com, 01hkmpfn2nne, DIRECT
 pubmatic.com, 161683, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 17598, RESELLER, 0bfd66d529a55807
@@ -134,7 +129,7 @@ rubiconproject.com, 23876, RESELLER, 0bfd66d529a55807
 media.net, 8CUQ6928Q, RESELLER
 openx.com, 537140488, RESELLER, 6a698e2ec38604c6
 pubmatic.com, 160295, RESELLER, 5d62403b186f2ace
-xandr.com, 14082, RESELLER
+triplelift.com, 12465, RESELLER, 6c33edb13117fd86
 seedtag.com, 68d41e72450be60007156a5a, DIRECT
 xandr.com, 4009, DIRECT, f5ab79cb980f11d1
 smartadserver.com, 3050, DIRECT
@@ -149,3 +144,10 @@ rubiconproject.com, 21274, RESELLER, 0bfd66d529a55807
 pubmatic.com, 165321, RESELLER, 5d62403b186f2ace
 xandr.com, 11201, RESELLER
 risecodes.com, 636cc1381c35e10001b200c7, RESELLER
+richaudience.com, YTvahfGsWE, DIRECT
+pubmatic.com, 81564, RESELLER, 5d62403b186f2ace
+rubiconproject.com, 13510, RESELLER
+adform.com, 1942, RESELLER
+
+
+
